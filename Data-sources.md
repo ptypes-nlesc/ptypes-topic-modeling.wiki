@@ -1,8 +1,7 @@
 ## A list of data sources
 
-Include advantage and disadvantage
-* Scraping target websites
-* dvdwebsites (iafd, adultdvdtalk, adultdvdempire)
-* internet providers
-* 
- 
+| Source | Description | Advantage | Disadvantage  | 
+| --- | --- | --- | --- |
+| Scrapping target website |pornhub, | specific to NL| Difficult to get| 
+| DVD review websites | iafd, adultdvdtalk, adultdvdempire |complete text, indexed | not NL | 
+|Internet service providers||||
