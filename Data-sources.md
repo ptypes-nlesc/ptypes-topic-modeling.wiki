@@ -10,4 +10,4 @@
 |paper| data|
 | --- | --- |
 |https://hal.science/hal-00937745v2/document| https://mazieres.gitlab.io/sexualitics/index.html|
-|Thompson et al 2019|https://components.one/datasets/metadata-from-218000-pornhub-videos-jan-2008-dec-2018|
+|https://components.one/posts/every-story-is-an-epstein-story-stoya-pornhub-step-porn|https://components.one/datasets/metadata-from-218000-pornhub-videos-jan-2008-dec-2018|
